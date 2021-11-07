@@ -1,12 +1,12 @@
 ## Intro - Ola
-Introduce the show and crew
-Introduce the tiny task 
+* Introduce the show and crew
+* Introduce the tiny task 
 
 -> Transition by Ola: “....?!”
 
 ## PirateChat - Ola (this time with Tom  Erik, next time guest)
-Question 1
-Question 2
+* Question 1
+* Question 2
 
 -> Transition by Ola: “Tom Erik what are we doing today”
 
@@ -19,8 +19,8 @@ Question 2
 -> Transition by Ola: “Now let’s hear ….”
 
 ## Plug session - Ola
-Ola pulls plug link up on screen
-The plug (this time Ola’s, next time guest + one of us)
+* Ola pulls plug link up on screen
+* The plug (this time Ola’s, next time guest + one of us)
 
 ## Outro - Ola
 
